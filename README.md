@@ -18,9 +18,11 @@ Output is written to standard out in space separated format:
 SMILES compound-name harmonic-mean geometric-mean arithmetic-mean divided-by-smaller-molecule logarithmic-scaling
 
 limitations:
-SMILES containing lower case letters (e.g. c1ccccc1) are not allowed
-isotopes (e.g. [13C]), except [2H] should be converted to their normal element
-inorganic elements and counter ions (e.g. Fe, Mg, Na, K) should be removed
+SMILES containing lower case letters (e.g. c1ccccc1) are not allowed. 
+These should be converted to Kekule structures e.g. using 
+obabel <aromatic_smiles>.smi -O localized_dbs_smiles.smi -xk 
+Isotopes (e.g. [13C]), except [2H] should be converted to their regular element name.
+Inorganic elements and counter ions (e.g. Fe, Mg, Na, K) should be removed.
 
 
 Generating alternative frequency matrices for your set of compounds:
