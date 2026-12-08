@@ -470,7 +470,7 @@ while(defined($cj = <OTHERS>)) {
       for ($kk=1 ; $kk <= $nsubst[$k] ; $kk++) {
         $sr12 = $sr12 + $qf12[$k][$kk] ;
       }
-      $s12[$j][$k] = ($sq12 + $sr12) / (2.0*max($sq12,$sr12)) ;
+      $s12[$j][$k] = ($sq12 + $sr12) / (2.0*max($sq12,$sr12,0.00000001)) ;
 #     print "j $j  k $k  s12 $s12[$j][$k]\n";
       $scm[$j][$k] = $scm[$j][$k] + $s12[$j][$k] ;
     }
@@ -487,7 +487,7 @@ while(defined($cj = <OTHERS>)) {
       for ($kk=1 ; $kk <= $nangles[$k] ; $kk++) {
         $sr13 = $sr13 + $qf13[$k][$kk] ;
       }
-      $s13[$j][$k] = ($sq13 + $sr13) / (2.0*max($sq13,$sr13)) ;
+      $s13[$j][$k] = ($sq13 + $sr13) / (2.0*max($sq13,$sr13,0.00000001)) ;
 #     print "j $j  k $k  s13 $s13[$j][$k]\n";
       $scm[$j][$k] = $scm[$j][$k] + $s13[$j][$k] ;
     }
@@ -504,7 +504,7 @@ while(defined($cj = <OTHERS>)) {
       for ($kk=1 ; $kk <= $ntors[$k] ; $kk++) {
         $sr14 = $sr14 + $qf14[$k][$kk] ;
       }
-      $s14[$j][$k] = ($sq14 + $sr14) / (2.0*max($sq14,$sr14)) ;
+      $s14[$j][$k] = ($sq14 + $sr14) / (2.0*max($sq14,$sr14,0.00000001)) ;
 #     print "j $j  k $k  s14 $s14[$j][$k]\n";
       $scm[$j][$k] = $scm[$j][$k] + $s14[$j][$k] ;
     }
